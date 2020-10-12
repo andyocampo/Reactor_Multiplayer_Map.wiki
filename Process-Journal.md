@@ -21,5 +21,6 @@ Getting re-used to the trenchbroom controls and shortcuts, but everything is mov
 ![Graybox Update 1](https://cdn.discordapp.com/attachments/345436017261805581/765036156878192650/unknown.png)
 # 12:30am update
 I had to scrap everything because the pentadecagon in the center caused a lot of problems with the grid and was just hard to build around in general so I decided to re-do it using a dodecagon instead, which is a lot easier to manipulate and uses a LOT fewer triangles.
+
 ![Update 2](https://media.discordapp.net/attachments/380889734769016832/765085736978350110/unknown.png?width=785&height=701)
 
