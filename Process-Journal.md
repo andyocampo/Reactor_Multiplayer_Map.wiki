@@ -16,3 +16,6 @@ Alright, that's all for today.
 ## Grayboxing first day (7:10pm - October 11, 2020)
 Went back home for the weekend so I had to move everything to my laptop and get it set up for grayboxing. Going to start some of the level now, but with the amount of work I have this week it may not come out as perfect as I would like but we'll see how it goes. As of right now, I've made a big box to be able to compile and test the map frequently and not have any leaks of the void.
 ![Graybox day 1](https://cdn.discordapp.com/attachments/345436017261805581/765004549084676132/unknown.png)
+# 9:20pm update
+Getting re-used to the trenchbroom controls and shortcuts,but everything is moving pretty smoothly. So far the thing that took the longest was trying to replicate a cylinder in the middle to be a "reactor". Using some external tools I measured a pentadecagon and created it in trenchbroom. It has a lot of triangles and vertices so hopefully, it doesn't cause too much slowing down.
+![Graybox Update 1](https://cdn.discordapp.com/attachments/345436017261805581/765036156878192650/unknown.png)
