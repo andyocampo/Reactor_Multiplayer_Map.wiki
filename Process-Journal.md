@@ -37,3 +37,10 @@ This is probably all I'm doing for tonight, had lots of setbacks because of resi
 Finished the rest of the base floor layout and now starting to do walls. I want it so that there are several opens that allow players to see the center reactor so that players are never really safe when they are in the middle.
 
 ![Graybox day 2](https://cdn.discordapp.com/attachments/345436017261805581/765686885355749416/unknown.png)
+
+#11:50pm Update
+I've began adding the top floor and ran into some issues with vertices and ghost collisions but was able to find a work around for them. Here's what the top floor looks like so far:
+
+![Top Floor Graybox](https://media.discordapp.net/attachments/345436017261805581/765858412146720798/unknown.png?width=720&height=211)
+
+Players on the top floor can aim at those on the bottom and vice versa. This will be interesting to playtest to see whether or not those on high ground have an advantage to those at the bottom.
