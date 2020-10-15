@@ -44,3 +44,8 @@ I've began adding the top floor and ran into some issues with vertices and ghost
 ![Top Floor Graybox](https://media.discordapp.net/attachments/345436017261805581/765858412146720798/unknown.png?width=720&height=211)
 
 Players on the top floor can aim at those on the bottom and vice versa. This will be interesting to playtest to see whether or not those on high ground have an advantage to those at the bottom.
+
+# Grayboxing final day (4:25am - October 15, 2020)
+It took a lot longer than I expected but I managed to get all the walls up and most of the ares sealed off, there's still some tweaks I will probably make here and there but as of now the graybox is looking decent. I might fix the lava a bit so its closed in but I can do that when I have more time.
+
+![Graybox finish](https://media.discordapp.net/attachments/345436017261805581/766267912042053652/unknown.png?width=1030&height=701)
