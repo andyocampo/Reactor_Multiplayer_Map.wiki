@@ -75,7 +75,7 @@ _"I didn't know about the tunnels until, the end, maybe if u put a spawn point d
 
 _"The stairs confused me a little but and some little rooms on the second floor"_
 
-I think this was some of the best feedback as I hadn't put a spawnpoint in the tunnels and no one had been to them or knew about them until I mentioned it maybe last minute while playtesting. I will definitely be adding a spawnpoint down there and see how that changes things.
+I think this was some of the best feedback as I hadn't put a spawn point in the tunnels and no one had been to them or knew about them until I mentioned it maybe last minute while playtesting. I will definitely be adding a spawn point down there and see how that changes things.
 
 **Third, asking what they thought on the size of the map:**
 
@@ -89,3 +89,20 @@ I was actually surprised they thought the sizing was fine as I felt so lost in t
 
 **Data visualizations**
 
+![Overall Enjoyment](https://cdn.discordapp.com/attachments/345436017261805581/768589857207222292/unknown.png)
+
+This is the overall enjoyment the testers had with the map, I'm glad that the numbers are relatively high.
+
+![Difficulty Learning Layout](https://media.discordapp.net/attachments/345436017261805581/768589887808733194/unknown.png)
+
+This chart is one I want to think about as I think the layout is pretty big and therefore can be confusing, I think adding some more notable landmarks and other things can help players figure out where they are exactly.
+
+![Difficulty Finding Players](https://media.discordapp.net/attachments/345436017261805581/768589904299950080/unknown.png)
+
+This one surprised me as I really had some difficulty finding players when playing the map. I didn't expect the numbers to be this low but I still feel that it can be improved.
+
+![Spawn Points](https://media.discordapp.net/attachments/345436017261805581/768589926551257118/unknown.png)
+
+Now I'm not completely sure if player 3 genuinely had a rough time when spawning or if the accidentally chose the highest value, but the other two seemed to think the spawn points were relatively safe, which is good to know. I'll probably move around spawn points to see if I can make them safer.
+
+There was other data for pickups but I didn't include those as at the time of playtesting there were no pickups in the map.
