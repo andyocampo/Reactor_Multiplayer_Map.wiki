@@ -87,7 +87,7 @@ _"The map size is good but it can sometimes get hard to find people with only 4 
 
 I was actually surprised they thought the sizing was fine as I felt so lost in the huge map. I think the third response is somewhat how I feel about it as well. Removing the tunnels could be an option as well but I want to get some more playtesting feedback with a spawnpoint down there.
 
-**Data visualizations**
+## Data visualizations
 
 ![Overall Enjoyment](https://cdn.discordapp.com/attachments/345436017261805581/768589857207222292/unknown.png)
 
