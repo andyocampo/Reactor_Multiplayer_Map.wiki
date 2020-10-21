@@ -38,7 +38,7 @@ Finished the rest of the base floor layout and now starting to do walls. I want 
 
 ![Graybox day 2](https://cdn.discordapp.com/attachments/345436017261805581/765686885355749416/unknown.png)
 
-#11:50pm Update
+## 11:50pm Update
 I've began adding the top floor and ran into some issues with vertices and ghost collisions but was able to find a work around for them. Here's what the top floor looks like so far:
 
 ![Top Floor Graybox](https://media.discordapp.net/attachments/345436017261805581/765858412146720798/unknown.png?width=720&height=211)
@@ -51,3 +51,41 @@ It took a lot longer than I expected but I managed to get all the walls up and m
 ![Graybox finish](https://media.discordapp.net/attachments/345436017261805581/766267912042053652/unknown.png?width=1030&height=701)
 
 Also, here's a [video walkthrough](https://youtu.be/0pw0EXH3CGE) of the map.
+
+# Playtesting (7:00pm - October 15, 2020)
+Today we did some playtesting and I got some really good feedback. The first thing I noticed was that the map was really, really big for a 4 player deathmatch map. Compared to the other maps we tested today, this map had the smallest amount of kills. That might be in part because it was sort of hard to find others.
+
+I'll be breaking apart some of the data I got from the playtests.
+
+**First, asking which areas felt most fun and strategic:**
+
+_"Inside the buildings was the best area for cover"_
+
+_"The top, the middle, and the side rooms"_
+
+_"The middle part of the map and the side rooms on the first floor felt more fun"_
+
+It was a little interesting to me seeing how everyone found the side rooms strategic/fun places. They were mostly places to connect sections but I think it makes sense as they are some of the more open areas. I'm also glad they found the middle/top fun.
+
+**Second, asking which areas felt least fun or places you went to less:**
+
+_"I didn't get to see the basement area and i'm partly sad about it. but it's still a good map"_
+
+_"I didn't know about the tunnels until, the end, maybe if u put a spawn point down there people would notice them easier"_
+
+_"The stairs confused me a little but and some little rooms on the second floor"_
+
+I think this was some of the best feedback as I hadn't put a spawnpoint in the tunnels and no one had been to them or knew about them until I mentioned it maybe last minute while playtesting. I will definitely be adding a spawnpoint down there and see how that changes things.
+
+**Third, asking what they thought on the size of the map:**
+
+_"this was nicely sized, large enough to hide for a small bit and catch yourself, but small enough to 360 no scope from the top level."_
+
+_"Overall I thought it was big in a good way. Maybe the side rooms could be shrunk a bit, and/or remove the tunnels"_
+
+_"The map size is good but it can sometimes get hard to find people with only 4 players"_
+
+I was actually surprised they thought the sizing was fine as I felt so lost in the huge map. I think the third response is somewhat how I feel about it as well. Removing the tunnels could be an option as well but I want to get some more playtesting feedback with a spawnpoint down there.
+
+**Data visualizations**
+
