@@ -57,7 +57,7 @@ Today we did some playtesting and I got some really good feedback. The first thi
 
 I'll be breaking apart some of the data I got from the playtests.
 
-**First, asking which areas felt most fun and strategic:**
+### First, asking which areas felt most fun and strategic:
 
 _"Inside the buildings was the best area for cover"_
 
@@ -67,7 +67,7 @@ _"The middle part of the map and the side rooms on the first floor felt more fun
 
 It was a little interesting to me seeing how everyone found the side rooms strategic/fun places. They were mostly places to connect sections but I think it makes sense as they are some of the more open areas. I'm also glad they found the middle/top fun.
 
-**Second, asking which areas felt least fun or places you went to less:**
+### Second, asking which areas felt least fun or places you went to less:
 
 _"I didn't get to see the basement area and i'm partly sad about it. but it's still a good map"_
 
@@ -77,7 +77,7 @@ _"The stairs confused me a little but and some little rooms on the second floor"
 
 I think this was some of the best feedback as I hadn't put a spawn point in the tunnels and no one had been to them or knew about them until I mentioned it maybe last minute while playtesting. I will definitely be adding a spawn point down there and see how that changes things.
 
-**Third, asking what they thought on the size of the map:**
+### Third, asking what they thought on the size of the map:
 
 _"this was nicely sized, large enough to hide for a small bit and catch yourself, but small enough to 360 no scope from the top level."_
 
@@ -106,3 +106,53 @@ This one surprised me as I really had some difficulty finding players when playi
 Now I'm not completely sure if player 3 genuinely had a rough time when spawning or if the accidentally chose the highest value, but the other two seemed to think the spawn points were relatively safe, which is good to know. I'll probably move around spawn points to see if I can make them safer.
 
 There was other data for pickups but I didn't include those as at the time of playtesting there were no pickups in the map.
+
+# Updating Map Based on feedback (8:00am October 21, 2020)
+
+So I really wanted to make the map a lot smaller so the first thing I did was scale it down in its entirety. Of course, this caused a lot of issues such as brushes being mildly off grid and some geometry getting really messed up. I took some time to fix all that and then added some more contrasting textures to help differentiate each of the different elements of the map.
+
+![Map feedback](https://cdn.discordapp.com/attachments/345436017261805581/768805564876587049/unknown.png)
+
+# Adding More Architectural Elements (5:00am October 22, 2020)
+
+Here's some of the architectural elements that I added to the map, some have actual gameplay purposes like ledges that allow the player to pick up items and jump around the map easier while others are simply there for aesthetics.
+
+### Before
+![Before Pillars](https://media.discordapp.net/attachments/345436017261805581/768807138851422208/unknown.png?width=720&height=483)
+
+### After
+![After Pillars](https://media.discordapp.net/attachments/345436017261805581/768807622811713566/unknown.png?width=720&height=481)
+
+I think the pillars look a lot nicer this way and add a sense of realistic structure to them, as extra supports. I was gonna have them connect all around with another pair of the supports but for some reason it would cause visual glitches when compiling.
+
+### Before
+![Before Ledges 1](https://media.discordapp.net/attachments/345436017261805581/768807189208498206/unknown.png?width=720&height=388)
+
+### After
+![After Ledges 1](https://media.discordapp.net/attachments/345436017261805581/768807800552816640/unknown.png?width=720&height=336)
+
+I really like this addition cause not only does it add a layer to the map, but it allows players to quickly go down to the center of the map without taking damage. It also adds an armor pickup, and when they go on the ledge, players are very vulnerable!
+
+### Before
+![Before Ledge 2](https://media.discordapp.net/attachments/345436017261805581/768807240324087838/unknown.png)
+
+### After
+![After Ledge 2](https://media.discordapp.net/attachments/345436017261805581/768807876482826280/unknown.png)
+
+I also really like this ledge addition as it lets players go from one of the rooms to the center by jumping forward. It's also a little area to shoot at other players, but it's very open and makes the player standing on it vulnerable. One reason I implemented this ledge specifically is because during playtesting, one of the testers kept jumping on the window and shooting from on top of it, but would always fall to the lava if they moved too much. This will give them a little area to stand and shoot.
+
+### Before
+![Before Ledge 3](https://media.discordapp.net/attachments/345436017261805581/768807303050428466/unknown.png)
+
+### After
+![After Ledge 3](https://media.discordapp.net/attachments/345436017261805581/768807931465826304/unknown.png)
+
+This is the ledge opposite of the previous ledge, and I wanted to do some symmetry with it just so it seemed more balanced, except that on this ledge you cannot make it to the center unlike the other. You can maybe make it to a ramp that connects the rooms, but not to the center.
+
+### Before
+![Before Tunnels](https://media.discordapp.net/attachments/345436017261805581/768807396712775680/unknown.png?width=720&height=477)
+
+### After
+![After Tunnels](https://media.discordapp.net/attachments/345436017261805581/768808071597522974/unknown.png?width=720&height=476)
+
+So for these I just wanted some simple pillars just because I was feeling that the tunnels were a little too dry and I felt that this would be a decent addition just to add more variety. There are four pillars stationed around the center of the tunnel and give more cover for those trying to get some of the better items in down there.
