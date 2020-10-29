@@ -156,3 +156,19 @@ This is the ledge opposite of the previous ledge, and I wanted to do some symmet
 ![After Tunnels](https://media.discordapp.net/attachments/345436017261805581/768808071597522974/unknown.png?width=720&height=476)
 
 So for these I just wanted some simple pillars just because I was feeling that the tunnels were a little too dry and I felt that this would be a decent addition just to add more variety. There are four pillars stationed around the center of the tunnel and give more cover for those trying to get some of the better items in down there.
+
+# Texturing (5:00pm October 27, 2020)
+Started texturing and began to realize that so many of my brushes are way off grid so everything will be a bit more complex than I had imagined it to be. This is what I have as of now:
+
+![Texture 1](https://media.discordapp.net/attachments/345436017261805581/771343636910571550/unknown.png)
+
+I want it to feel very metallic to keep that same nuclear reactor theme as the main component of the map. I Added borders here and there to make the change of textures feel less harsh.
+
+# Lighting (6:30am October 29th, 2020)
+I spent all day texturing yesterday and now I have been tackling lighting. I want it to be bright but not too bright. The lava sets a lot of the mood for the center area while the light pillars also provide light. I've basically finished lighting the map but I keep running into several issues where torches don't light the correct areas and are not textured. I think this has to do with the map basically being off grid but I'm no entirely sure. 
+
+![torches broke](https://media.discordapp.net/attachments/345436017261805581/771343014710870026/unknown.png)
+
+This is what the lighting looks like so far:
+
+![Lighting](https://media.discordapp.net/attachments/345436017261805581/771345241696501780/unknown.png?width=1239&height=701)
