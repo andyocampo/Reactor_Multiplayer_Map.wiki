@@ -204,4 +204,4 @@ This is what the lighting looks like so far:
 I also added a skybox from dumptruck_ds and fog to make the map have more depth!
 
 # Finished Map!!! (8:00am October 29th, 2020)
-Here's a walkthrough of the finished map, _Reactor_.
+Here's a [video walkthrough](https://www.youtube.com/watch?v=l1sGD6cOrhM&feature=youtu.be) of the finished map, _Reactor_.
