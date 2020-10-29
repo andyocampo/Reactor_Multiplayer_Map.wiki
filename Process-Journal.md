@@ -157,8 +157,35 @@ This is the ledge opposite of the previous ledge, and I wanted to do some symmet
 
 So for these I just wanted some simple pillars just because I was feeling that the tunnels were a little too dry and I felt that this would be a decent addition just to add more variety. There are four pillars stationed around the center of the tunnel and give more cover for those trying to get some of the better items in down there.
 
+# Playtesting 2 (7:00pm - October 22, 2020)
+This time around I didn't get a full session of 4 player deathmatch because one of the testers was a little too busy fixing their map to play mine, and another one was lagging real bad that they couldn't really test and enjoy the level, but I think I narrowed down the issues that I had with the map.
+
+Some of the feedback I got was that the tunnels didn't really add much to the level as no one would ever go there. The tester who was lagging said they avoided the central area because they would fall into the lava far too often.
+
+### Least fun area:
+
+_"Underground tunnel. Mostly because nobody went there. The inclusion of that really strong armor made me go there to pick it up but nobody went there."_
+
+_"I tried to avoid the center because of all the lava."_
+
+### Thoughts on size of map:
+
+_"A bit too big for 4 players. If we had 6-8 players it would be better."_
+
+_"Seemed far too large for 2-4 players."_
+
+### Difficulty finding players (1 - easy, 10 - difficult):
+
+![Difficulty finding players 2](https://media.discordapp.net/attachments/345436017261805581/771371240023392296/unknown.png)
+
+Much of the data I got this week was not that different from last weeks except this specific question as last playtest most players said they had a fairly easy time finding other players but this time the players found it way more difficult, choosing 7 and 8 on a scale of 10 respectively. This may just be because of the missing tester, but it encouraged me to make the map even smaller than it was.
+
+# Updating based on feedback Pt. 2 (2:00pm October 26, 2020)
+
+Just a quick update, I updated the map to be a lot smaller scale and a bunch of geometry issues appeared which is not surprising considering that most of the map is off grid now but I've managed to fix the areas with broken vertices and areas leading to the void.
+
 # Texturing (5:00pm October 27, 2020)
-Started texturing and began to realize that so many of my brushes are way off grid so everything will be a bit more complex than I had imagined it to be. This is what I have as of now:
+Started texturing and began to realize that so many of my brushes are way more off grid than I thought so everything will be a bit more complex than I had imagined it to be. This is what I have as of now:
 
 ![Texture 1](https://media.discordapp.net/attachments/345436017261805581/771343636910571550/unknown.png)
 
@@ -172,3 +199,9 @@ I spent all day texturing yesterday and now I have been tackling lighting. I wan
 This is what the lighting looks like so far:
 
 ![Lighting](https://media.discordapp.net/attachments/345436017261805581/771345241696501780/unknown.png?width=1239&height=701)
+
+### 7:00am update
+I also added a skybox from dumptruck_ds and fog to make the map have more depth!
+
+# Finished Map!!! (8:00am October 29th, 2020)
+Here's a walkthrough of the finished map, _Reactor_.
